@@ -47,7 +47,7 @@ function About() {
         <div className="about-layout">
           <img
             className="about-photo"
-            src="/portfolio/assets/TeoAbout.jpg"
+            src="/assets/TeoAbout.jpg"
             width="900"
             height="1200"
             alt={T.photo_alt}

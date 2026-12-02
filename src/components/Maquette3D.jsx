@@ -7,8 +7,8 @@ import { MAQUETTE_URL } from '../constants';
 
 // Captures de la maquette en mode ?embed=1, une par vue
 const POSTERS = {
-  romaine: '/portfolio/assets/projet/maquette-cryptoportiques.jpg',
-  medievale: '/portfolio/assets/projet/maquette-cryptoportiques-chapelle.jpg',
+  romaine: '/assets/projet/maquette-cryptoportiques.jpg',
+  medievale: '/assets/projet/maquette-cryptoportiques-chapelle.jpg',
 };
 
 // Délai de secours quand requestIdleCallback n'existe pas (Safari)

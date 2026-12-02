@@ -12,7 +12,7 @@ const CASE_STUDIES = [
     tags: ['React', 'Strapi (TypeScript)', 'PostgreSQL', 'Vercel'],
     media: {
       // capture pleine page en 1440 px de large, qui défile au survol
-      image: '/portfolio/assets/projet/nlm-pleine-page.jpg',
+      image: '/assets/projet/nlm-pleine-page.jpg',
       width: 1440,
       height: 2348,
       scroll: true,
@@ -147,7 +147,7 @@ const OTHER_PROJECTS = [
       fr: 'Application de bureau en Java, avec chiffrement AES et mot de passe maître haché.',
       en: 'Java desktop app with AES encryption and a hashed master password.',
     },
-    image: '/portfolio/assets/projet/CaptureGestionnaireMotDePasse.png',
+    image: '/assets/projet/CaptureGestionnaireMotDePasse.png',
     width: 800,
     height: 600,
     alt: { fr: 'Fenêtre principale du gestionnaire de mots de passe', en: 'Main window of the password manager' },

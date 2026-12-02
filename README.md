@@ -2,7 +2,7 @@
 
 Mon portfolio : mes projets, mes stages et ma formation. Je suis en Master Informatique ILSEN à Avignon Université et je cherche une alternance.
 
-**En ligne : [teomthd.github.io/portfolio](https://teomthd.github.io/portfolio/)**
+**En ligne : [teomathiaud.fr](https://teomathiaud.fr/)**
 
 ![Capture du portfolio](docs/capture.png)
 
@@ -18,7 +18,7 @@ Mon portfolio : mes projets, mes stages et ma formation. Je suis en Master Infor
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173/portfolio/
+npm run dev        # http://localhost:5173/
 npm run test:run   # tests
 npm run build      # build de production dans dist/
 ```

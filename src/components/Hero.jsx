@@ -20,7 +20,7 @@ function Hero() {
             <div className="hero-cta">
               <a href="#projects" className="btn btn-primary">{T.cta_projects}</a>
               <a
-                href="/portfolio/assets/CVMathiaudTeo.pdf"
+                href="/assets/CVMathiaudTeo.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-secondary"

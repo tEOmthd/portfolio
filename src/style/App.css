@@ -1,40 +1,42 @@
-/* ===== DESIGN TOKENS : LIGHT (default) ===== */
+/* ===== DESIGN TOKENS : LIGHT (default) =====
+   Mêmes couleurs et polices que sites.teomathiaud.fr */
 :root {
-  --bg-primary:    #F7F7F5;
-  --bg-secondary:  #FFFFFF;
-  --bg-surface:    #FAFAF8;
-  --border:        #E8E8E4;
+  --bg-primary:    #F4F1F5;
+  --bg-secondary:  #FBFAFB;
+  --bg-surface:    #EDE7EF;
+  --border:        #DCD3DF;
   --accent:        #E07B39;
   --accent-hover:  #C96525;
-  --accent-light:  rgba(224, 123, 57, 0.10);
+  --accent-light:  rgba(224, 123, 57, 0.12);
   --accent-text:   #A84D16;
-  --on-accent:     #0C0C0A;
-  --text-primary:  #0C0C0A;
-  --text-secondary:#5C5C58;
-  --text-muted:    #6E6E69;
-  --shadow:        0 4px 24px rgba(0, 0, 0, 0.06);
-  --shadow-lg:     0 8px 48px rgba(0, 0, 0, 0.10);
+  --on-accent:     #2A1A2E;
+  --text-primary:  #2A1A2E;
+  --text-secondary:#5B4A60;
+  --text-muted:    #6B5A70;
+  --shadow:        0 4px 24px rgba(42, 26, 46, 0.06);
+  --shadow-lg:     0 8px 48px rgba(42, 26, 46, 0.10);
   --transition:    0.25s ease;
-  --font-display:  'Syne', sans-serif;
-  --font-body:     'Inter', sans-serif;
-  --font-mono:     'JetBrains Mono', monospace;
+  --font-display:  'Funnel Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:     'Funnel Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:     var(--font-body);
+  --font-logo:     'Syne', var(--font-display);
 }
 
 [data-theme="dark"] {
-  --bg-primary:    #0A0A08;
-  --bg-secondary:  #111110;
-  --bg-surface:    #181817;
-  --border:        #242420;
+  --bg-primary:    #2A1A2E;
+  --bg-secondary:  #241628;
+  --bg-surface:    #35223A;
+  --border:        #4A3352;
   --accent:        #E07B39;
   --accent-hover:  #F08C4A;
-  --accent-light:  rgba(224, 123, 57, 0.12);
-  --accent-text:   #E07B39;
-  --on-accent:     #0C0C0A;
-  --text-primary:  #F2F2EE;
-  --text-secondary:#A0A09C;
-  --text-muted:    #8E8E89;
-  --shadow:        0 4px 24px rgba(0, 0, 0, 0.50);
-  --shadow-lg:     0 8px 48px rgba(0, 0, 0, 0.60);
+  --accent-light:  rgba(224, 123, 57, 0.14);
+  --accent-text:   #EE8D4E;
+  --on-accent:     #2A1A2E;
+  --text-primary:  #F4EFF5;
+  --text-secondary:#BBA9C2;
+  --text-muted:    #A693AD;
+  --shadow:        0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg:     0 8px 48px rgba(0, 0, 0, 0.45);
 }
 
 /* ===== RESET ===== */
@@ -56,6 +58,15 @@ body {
   color: var(--text-primary);
   transition: background-color var(--transition), color var(--transition);
   -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+p {
+  text-wrap: pretty;
 }
 
 a {
@@ -88,11 +99,12 @@ button {
 .section-title {
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 6vw, 4.2rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1;
   color: var(--text-primary);
   margin-bottom: 72px;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
 }
 
 /* ===== LIENS TEXTE ===== */
@@ -124,8 +136,8 @@ button {
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1;
-  border-radius: 4px;
-  border: 1px solid transparent;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
   cursor: pointer;
   transition: background var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
   white-space: nowrap;
@@ -170,7 +182,8 @@ button {
 /* ===== DATES ===== */
 .date {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 

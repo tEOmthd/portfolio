@@ -63,7 +63,7 @@ describe('Projects : autres projets', () => {
     renderWithProviders(<Projects />);
     expect(screen.getByRole('heading', { level: 3, name: 'Autres projets' })).toBeInTheDocument();
     const card = screen.getByRole('heading', { level: 4, name: 'Gestionnaire de mots de passe' }).closest('li');
-    expect(within(card).getByRole('img')).toHaveAttribute('src', '/portfolio/assets/projet/CaptureGestionnaireMotDePasse.png');
+    expect(within(card).getByRole('img')).toHaveAttribute('src', '/assets/projet/CaptureGestionnaireMotDePasse.png');
     expect(within(card).getByText(/chiffrement AES/)).toBeInTheDocument();
     expect(within(card).getByRole('link', { name: /code/i })).toHaveAttribute(
       'href',
@@ -129,7 +129,7 @@ describe('Projects : capture NLM', () => {
   it('utilise la capture pleine page qui défile au survol', () => {
     renderWithProviders(<Projects />);
     const img = screen.getByRole('img', { name: /NLM Production, en entier/ });
-    expect(img).toHaveAttribute('src', '/portfolio/assets/projet/nlm-pleine-page.jpg');
+    expect(img).toHaveAttribute('src', '/assets/projet/nlm-pleine-page.jpg');
     expect(img.parentElement).toHaveClass('case-media', 'is-scroll');
   });
 });

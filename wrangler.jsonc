@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers, site statique : on sert juste le dossier dist
+  "name": "portfolio-teomathiaud",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
