@@ -41,7 +41,6 @@ const fr = {
     lead: 'Je développe des applications web et des applications VR. Je suis en Master Informatique ILSEN à Avignon Université.',
     search: [
       { label: 'Je cherche', value: 'Une alternance en développement logiciel' },
-      { label: 'Rythme', value: '2 semaines en entreprise, 2 semaines en cours' },
       { label: 'Secteur', value: 'Avignon, Nîmes' },
       { label: 'Début', value: 'Septembre 2027' },
     ],

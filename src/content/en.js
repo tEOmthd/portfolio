@@ -41,7 +41,6 @@ const en = {
     lead: "I build web apps and VR apps. I'm doing a Master's in Computer Science (ILSEN) at Avignon Université.",
     search: [
       { label: 'Looking for', value: 'A work-study position in software development' },
-      { label: 'Schedule', value: '2 weeks at the company, 2 weeks at university' },
       { label: 'Area', value: 'Avignon, Nîmes' },
       { label: 'Start', value: 'September 2027' },
     ],
