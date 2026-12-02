@@ -15,14 +15,6 @@ function Hero() {
         <h1 id="hero-title" className="hero-name"><Split text={hero.name} /></h1>
         <p className="hero-lead">{hero.lead}</p>
 
-        <dl className="hero-search">
-          {hero.search.map((item, i) => (
-            <div key={item.label} className={`hero-search-item hero-search-${i}`}>
-              <dt>{item.label}</dt>
-              <dd>{item.value}</dd>
-            </div>
-          ))}
-        </dl>
 
         <div className="hero-cta">
           <a href={`#${projectsId}`} className="pill pill-solid">{hero.ctaProjects}</a>
