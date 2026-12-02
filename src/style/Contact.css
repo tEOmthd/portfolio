@@ -1,32 +1,37 @@
-.contact-open {
-  max-width: 620px;
-  font-size: 1.15rem;
-  line-height: 1.6;
-  color: var(--text-secondary);
-  margin-bottom: 40px;
+.contact-text {
+  max-width: 640px;
+  margin-top: 16px;
+  font-size: 22px;
+  line-height: 1.4;
 }
 
 .contact-email {
   display: inline-block;
+  max-width: 100%;
+  margin-top: 32px;
   font-family: var(--font-display);
-  font-size: clamp(1.6rem, 5.5vw, 4rem);
-  font-weight: 700;
-  letter-spacing: -0.035em;
+  font-weight: 600;
+  font-size: clamp(28px, 4.5vw, 64px);
+  letter-spacing: -0.03em;
   line-height: 1.1;
-  color: var(--text-primary);
+  text-decoration-thickness: 2px;
   overflow-wrap: anywhere;
-  border-bottom: 2px solid var(--text-primary);
-  transition: color var(--transition), border-color var(--transition);
-  margin-bottom: 40px;
-}
-
-.contact-email:hover {
-  color: var(--accent-text);
-  border-color: var(--accent);
 }
 
 .contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 32px;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 40px;
+}
+
+@media (max-width: 767px) {
+  .contact-text {
+    font-size: 19px;
+  }
+
+  .contact-links .pill {
+    width: 100%;
+  }
 }

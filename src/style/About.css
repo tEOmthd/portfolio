@@ -1,73 +1,127 @@
-.about-layout {
+/* Desktop : photo à gauche, titre et contenu à droite. Mobile : titre, photo, puis le reste */
+.about {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
-  gap: 64px;
-  align-items: start;
+  grid-template-columns: 360px minmax(0, 1fr);
+  grid-template-areas:
+    'photo title'
+    'photo content';
+  grid-template-rows: auto 1fr;
+  gap: 0 64px;
+}
+
+.about-title {
+  grid-area: title;
 }
 
 .about-photo {
+  grid-area: photo;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: 16px;
+  border-radius: var(--radius);
+  background: var(--placeholder);
 }
 
-.about-text p {
-  color: var(--text-secondary);
-  line-height: 1.7;
-  margin-bottom: 16px;
-  max-width: 620px;
+.about-content {
+  grid-area: content;
 }
 
-.about-text .about-lead {
-  font-size: 1.3rem;
-  line-height: 1.5;
-  color: var(--text-primary);
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 720px;
+  margin-top: 28px;
+  font-size: 20px;
+  line-height: 1.45;
 }
 
-.about-stack {
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(200px, 1fr);
+  gap: 40px 56px;
   margin-top: 48px;
 }
 
-.about-stack-title {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  margin-bottom: 8px;
+.about-label {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--text-2);
 }
 
-.stack-row {
+.about-stack dl {
   display: grid;
-  grid-template-columns: 160px minmax(0, 1fr);
-  gap: 24px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border);
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 10px 16px;
+  margin-top: 12px;
 }
 
-.stack-row dt {
-  color: var(--text-muted);
+.about-stack dl > div {
+  display: contents;
 }
 
-.stack-row dd {
-  color: var(--text-primary);
+.about-stack dt {
+  color: var(--text-2);
 }
 
-@media (max-width: 860px) {
-  .about-layout {
+.about-stack dd {
+  margin: 0;
+}
+
+.about-side {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about-side ul {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-side p {
+  margin-top: 12px;
+}
+
+@media (max-width: 1100px) {
+  .about-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'title'
+      'photo'
+      'content';
+    grid-template-rows: auto;
+    gap: 0;
   }
 
   .about-photo {
-    max-width: 320px;
+    margin-top: 32px;
+    max-width: 360px;
   }
-}
 
-@media (max-width: 480px) {
-  .stack-row {
+  .about-intro {
+    font-size: 18px;
+  }
+
+  .about-grid {
+    margin-top: 40px;
+  }
+
+  .about-stack dl {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+
+  .about-stack dd {
+    margin-bottom: 12px;
   }
 }

@@ -1,36 +1,32 @@
 import '../style/Hero.css';
-import { useLang } from '../contexts/LangContext';
-import { translations } from '../i18n';
-import Maquette3D from './Maquette3D';
+import { useT } from '../i18n';
+import { LINKS } from '../content/shared';
 
 function Hero() {
-  const { lang } = useLang();
-  const T = translations[lang].hero;
+  const t = useT();
+  const { hero } = t;
+  const projectsId = t.nav[0].id;
+  const contactId = t.nav[3].id;
 
   return (
-    <section id="hero" className="hero">
-      <div className="container">
-        <h1 className="hero-name">
-          Téo<br />Mathiaud
-        </h1>
+    <section id="top" className="hero" aria-labelledby="hero-title">
+      <div className="wrap">
+        <h1 id="hero-title" className="hero-name">{hero.name}</h1>
+        <p className="hero-lead">{hero.lead}</p>
 
-        <div className="hero-grid">
-          <div className="hero-intro">
-            <p className="hero-sub">{T.sub}</p>
-            <div className="hero-cta">
-              <a href="#projects" className="btn btn-primary">{T.cta_projects}</a>
-              <a
-                href="/assets/CVMathiaudTeo.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-secondary"
-              >
-                {T.cta_cv}
-              </a>
+        <dl className="hero-search">
+          {hero.search.map((item, i) => (
+            <div key={item.label} className={`hero-search-item hero-search-${i}`}>
+              <dt>{item.label}</dt>
+              <dd>{item.value}</dd>
             </div>
-          </div>
+          ))}
+        </dl>
 
-          <Maquette3D className="hero-maquette" view="romaine" caption eager live />
+        <div className="hero-cta">
+          <a href={`#${projectsId}`} className="pill pill-solid">{hero.ctaProjects}</a>
+          <a href={LINKS.cv} className="pill pill-outline" download>{hero.ctaCv}</a>
+          <a href={`#${contactId}`} className="text-link">{hero.ctaContact}</a>
         </div>
       </div>
     </section>

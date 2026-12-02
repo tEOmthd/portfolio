@@ -1,0 +1,40 @@
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  min-height: 100svh;
+  padding-block: 64px;
+}
+
+.not-found-logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-logo);
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+
+.not-found-logo .logo-dot {
+  color: var(--accent);
+}
+
+.not-found-title {
+  font-size: clamp(48px, 7vw, 104px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.not-found-text {
+  font-size: 22px;
+}
+
+.not-found-en {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}

@@ -3,6 +3,9 @@
   "name": "portfolio-teomathiaud",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    // /en sert /en/index.html, une adresse inconnue sert 404.html avec le code 404
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
   }
 }

@@ -1,0 +1,91 @@
+.background-columns {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px 80px;
+  margin-top: 40px;
+}
+
+.column-title {
+  font-size: 28px;
+}
+
+.entries {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.entry {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.entry-date {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.entry-when {
+  font-weight: 600;
+}
+
+/* point orange devant la formation en cours */
+.entry-dot {
+  width: 8px;
+  height: 8px;
+  margin-right: -2px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.entry-title {
+  margin-top: 8px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.entry-sub {
+  margin-top: 4px;
+}
+
+.entry-text {
+  margin-top: 12px;
+}
+
+.entry-link {
+  display: inline-block;
+  padding: 10px 0;
+  margin: -10px 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.entry-list {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry-tech {
+  margin-top: 8px;
+}
+
+@media (max-width: 1023px) {
+  .background-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .background-columns {
+    gap: 48px;
+    margin-top: 32px;
+  }
+
+  .column-title {
+    font-size: 24px;
+  }
+}

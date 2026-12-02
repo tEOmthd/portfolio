@@ -8,11 +8,11 @@ Mon portfolio : mes projets, mes stages et ma formation. Je suis en Master Infor
 
 ## Stack
 
-- React 19 et Vite
+- React 19 et Vite, pages pré-rendues au build (`scripts/prerender.js`)
 - CSS par composant, sans framework
-- Textes en français et en anglais
+- Une URL par langue : `/` en français, `/en/` en anglais
 - Tests avec Vitest et React Testing Library
-- Déployé sur GitHub Pages par GitHub Actions à chaque push sur `main`
+- Déployé sur Cloudflare Workers à chaque push sur `main`
 
 ## Lancer en local
 

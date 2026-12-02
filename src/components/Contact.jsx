@@ -1,35 +1,22 @@
 import '../style/Contact.css';
-import { useLang } from '../contexts/LangContext';
-import { translations } from '../i18n';
-import { useReveal } from '../hooks/useReveal';
-
-const EMAIL = 'mathiaud.teo@gmail.com';
-
-const LINKS = [
-  { key: 'linkedin', href: 'https://www.linkedin.com/in/teomthd/' },
-  { key: 'github', href: 'https://github.com/tEOmthd' },
-];
+import { useT } from '../i18n';
+import { LINKS } from '../content/shared';
+import ExternalLink from './ExternalLink';
 
 function Contact() {
-  const { lang } = useLang();
-  const T = translations[lang].contact;
-  const ref = useReveal();
+  const t = useT();
+  const c = t.contact;
 
   return (
-    <section id="contact" className="section contact-section reveal-section" ref={ref}>
-      <div className="container">
-        <h2 className="section-title">{T.title}</h2>
-
-        <p className="contact-open">{T.open}</p>
-
-        <a href={`mailto:${EMAIL}`} className="contact-email">{EMAIL}</a>
-
+    <section id={t.nav[3].id} className="section" aria-labelledby="contact-title">
+      <div className="wrap">
+        <h2 id="contact-title" className="section-title">{c.title}</h2>
+        <p className="contact-text">{c.text}</p>
+        <a href={`mailto:${LINKS.email}`} className="contact-email">{LINKS.email}</a>
         <div className="contact-links">
-          {LINKS.map(({ key, href }) => (
-            <a key={key} href={href} target="_blank" rel="noopener noreferrer" className="text-link">
-              {T[key]} <span aria-hidden="true">↗</span>
-            </a>
-          ))}
+          <a href={LINKS.cv} className="pill pill-solid" download>{c.cv}</a>
+          <ExternalLink href={LINKS.linkedin} className="text-link">LinkedIn</ExternalLink>
+          <ExternalLink href={LINKS.github} className="text-link">GitHub</ExternalLink>
         </div>
       </div>
     </section>

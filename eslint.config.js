@@ -12,7 +12,7 @@ const vitestGlobals = {
 };
 
 export default [
-  { ignores: ['dist', 'my-app', '**/*.min.js'] },
+  { ignores: ['dist', 'dist-ssr', 'my-app', '**/*.min.js'] },
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {
@@ -42,6 +42,15 @@ export default [
         { allowConstantExport: true },
       ],
     },
+  },
+  {
+    // entrée du pré-rendu : pas concernée par le rechargement à chaud
+    files: ['src/entry-server.jsx'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
+  {
+    files: ['scripts/**/*.js'],
+    languageOptions: { globals: globals.node },
   },
   {
     files: ['**/*.test.{js,jsx}'],
