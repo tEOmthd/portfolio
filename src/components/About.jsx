@@ -2,6 +2,7 @@ import '../style/About.css';
 import { useT } from '../i18n';
 import { IMAGES } from '../content/shared';
 import Img from './Img';
+import Split from './Split';
 
 function About() {
   const t = useT();
@@ -10,17 +11,19 @@ function About() {
   return (
     <section id={t.nav[2].id} className="section" aria-labelledby="about-title">
       <div className="wrap about">
-        <h2 id="about-title" className="section-title about-title">{a.title}</h2>
-        <Img image={IMAGES.photo} alt={a.photoAlt} sizes="(min-width: 768px) 360px, 100vw" className="about-photo" />
+        <h2 id="about-title" className="section-title about-title" data-split><Split text={a.title} /></h2>
+        <div className="about-photo" data-clip>
+          <Img image={IMAGES.photo} alt={a.photoAlt} sizes="(min-width: 768px) 360px, 100vw" />
+        </div>
 
         <div className="about-content">
           {a.intro.length > 0 && (
-            <div className="about-intro">
+            <div className="about-intro" data-reveal>
               {a.intro.map(sentence => <p key={sentence}>{sentence}</p>)}
             </div>
           )}
 
-          <div className="about-grid">
+          <div className="about-grid" data-reveal-group>
             <div className="about-stack">
               <h3 className="about-label">{a.stackTitle}</h3>
               <dl>

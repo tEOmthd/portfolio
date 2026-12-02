@@ -137,6 +137,12 @@
   border-top: 1px solid var(--line);
 }
 
+.project-secondary-visual {
+  align-self: start;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
 .project-secondary-visual img {
   width: 100%;
   aspect-ratio: 4 / 3;

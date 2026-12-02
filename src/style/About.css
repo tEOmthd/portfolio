@@ -15,11 +15,18 @@
 
 .about-photo {
   grid-area: photo;
+  align-self: start;
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  overflow: hidden;
   border-radius: var(--radius);
   background: var(--placeholder);
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .about-content {

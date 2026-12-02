@@ -256,6 +256,35 @@ main:focus {
   }
 }
 
+/* ===== ANIMATIONS (src/motion.js) ===== */
+/* un mot de titre dans son masque */
+.w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding: 0.08em 0 0.14em;
+  margin: -0.08em 0 -0.14em;
+}
+
+.wi {
+  display: inline-block;
+}
+
+/* État de départ, posé avant l'affichage ; les scripts animent vers l'état normal */
+.motion [data-split] .wi {
+  transform: translateY(115%);
+}
+
+.motion [data-reveal],
+.motion [data-reveal-group] > * {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.motion [data-clip] {
+  clip-path: inset(10% 6% 10% 6% round 16px);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;

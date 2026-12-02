@@ -99,17 +99,15 @@ const en = {
         context: 'BUT project, team of 4, 48 hours',
         title: 'DevArt, a VR escape game',
         text: 'The player records their movements for 10 seconds, then a clone replays them while the player acts elsewhere.',
-        // TODO: my role on DevArt, to be provided
-        role: '',
+        role: 'Developer, like the other team members.',
         imageAlt: '',
       },
       {
         id: 'passwordManager',
-        context: '',
+        context: 'School project',
         title: 'Password manager',
         text: 'A Java desktop app with AES encryption and a hashed master password.',
-        // TODO: my role on the password manager, to be provided
-        role: '',
+        role: 'Developer.',
         imageAlt: 'Window of the password manager: a table of saved accounts, with their expiry dates.',
       },
     ],

@@ -24,7 +24,7 @@ function Maquette3D() {
   }, [active]);
 
   return (
-    <div className="maquette">
+    <div className="maquette" data-clip>
       {active ? (
         <iframe
           ref={frameRef}

@@ -99,17 +99,15 @@ const fr = {
         context: 'Projet BUT, en équipe de 4, en 48 h',
         title: 'DevArt, escape game en VR',
         text: 'Le joueur enregistre ses mouvements pendant 10 secondes, puis un clone les rejoue pendant qu\'il agit ailleurs.',
-        // TODO : mon rôle sur DevArt, à fournir
-        role: '',
+        role: "Développeur, comme les autres membres de l'équipe.",
         imageAlt: '',
       },
       {
         id: 'passwordManager',
-        context: '',
+        context: 'Projet scolaire',
         title: 'Gestionnaire de mots de passe',
         text: 'Une application de bureau en Java, avec chiffrement AES et mot de passe maître haché.',
-        // TODO : mon rôle sur le gestionnaire de mots de passe, à fournir
-        role: '',
+        role: 'Développeur.',
         imageAlt: "Fenêtre du gestionnaire de mots de passe : un tableau des comptes enregistrés, avec leur date d'expiration.",
       },
     ],

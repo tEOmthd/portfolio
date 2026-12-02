@@ -1,6 +1,7 @@
 import '../style/Hero.css';
 import { useT } from '../i18n';
 import { LINKS } from '../content/shared';
+import Split from './Split';
 
 function Hero() {
   const t = useT();
@@ -11,7 +12,7 @@ function Hero() {
   return (
     <section id="top" className="hero" aria-labelledby="hero-title">
       <div className="wrap">
-        <h1 id="hero-title" className="hero-name">{hero.name}</h1>
+        <h1 id="hero-title" className="hero-name"><Split text={hero.name} /></h1>
         <p className="hero-lead">{hero.lead}</p>
 
         <dl className="hero-search">

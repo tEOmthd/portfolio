@@ -4,6 +4,7 @@ import { IMAGES, LINKS, TECH, CRYPTO_ID } from '../content/shared';
 import Img from './Img';
 import ExternalLink from './ExternalLink';
 import Maquette3D from './Maquette3D';
+import Split from './Split';
 
 function Facts({ items }) {
   return (
@@ -27,7 +28,7 @@ function MainProject() {
     <article id={CRYPTO_ID} className="project-main" aria-labelledby="crypto-title">
       <div className="project-main-visual">
         <Maquette3D />
-        <div className="project-thumbs">
+        <div className="project-thumbs" data-reveal>
           <Img
             image={IMAGES.maquetteMedievale}
             alt={c.medievaleAlt}
@@ -40,7 +41,7 @@ function MainProject() {
         </div>
       </div>
 
-      <div className="project-main-text">
+      <div className="project-main-text" data-reveal-group>
         <p className="secondary small">{c.context}</p>
         <h3 id="crypto-title" className="project-title-xl">{c.title}</h3>
         <p className="project-hook">{c.hook}</p>
@@ -74,10 +75,10 @@ function SecondaryProject() {
 
   return (
     <article className="project-secondary" aria-labelledby="nlm-title">
-      <div className="project-secondary-visual">
+      <div className="project-secondary-visual" data-clip>
         <Img image={IMAGES.nlm} alt={n.imageAlt} sizes="(min-width: 1440px) 616px, (min-width: 1024px) 45vw, 100vw" />
       </div>
-      <div className="project-secondary-text">
+      <div className="project-secondary-text" data-reveal-group>
         <p className="secondary small">{n.context}</p>
         <h3 id="nlm-title" className="project-title-l">{n.title}</h3>
         <p className="project-hook project-hook-s">{n.hook}</p>
@@ -106,13 +107,13 @@ function OtherProjects() {
 
   return (
     <div className="others">
-      <h3 className="others-title">{p.othersTitle}</h3>
+      <h3 className="others-title" data-reveal>{p.othersTitle}</h3>
       <ul className="others-list">
         {p.others.map(project => {
           const image = IMAGES[project.id];
           const hasThumb = Boolean(image && project.imageAlt);
           return (
-            <li key={project.id} className={hasThumb ? 'other' : 'other other-no-thumb'}>
+            <li key={project.id} className={hasThumb ? 'other' : 'other other-no-thumb'} data-reveal>
               {hasThumb && (
                 <Img image={image} alt={project.imageAlt} sizes="200px" className="other-thumb" />
               )}
@@ -140,7 +141,7 @@ function Projects() {
   return (
     <section id={t.nav[0].id} className="section projects" aria-labelledby="projects-title">
       <div className="wrap">
-        <h2 id="projects-title" className="section-title">{t.projects.title}</h2>
+        <h2 id="projects-title" className="section-title" data-split><Split text={t.projects.title} /></h2>
         <MainProject />
         <SecondaryProject />
         <OtherProjects />

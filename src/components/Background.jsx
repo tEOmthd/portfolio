@@ -1,10 +1,11 @@
 import '../style/Background.css';
 import { useT } from '../i18n';
 import { TECH, CRYPTO_ID } from '../content/shared';
+import Split from './Split';
 
 function Entry({ item, seeProject }) {
   return (
-    <li className="entry">
+    <li className="entry" data-reveal>
       <p className="entry-date">
         {item.current && <span className="entry-dot" aria-hidden="true" />}
         <span className="entry-when">{item.date}</span>
@@ -40,16 +41,16 @@ function Background() {
   return (
     <section id={t.nav[1].id} className="section" aria-labelledby="background-title">
       <div className="wrap">
-        <h2 id="background-title" className="section-title">{b.title}</h2>
+        <h2 id="background-title" className="section-title" data-split><Split text={b.title} /></h2>
         <div className="background-columns">
           <div>
-            <h3 className="column-title">{b.experienceTitle}</h3>
+            <h3 className="column-title" data-reveal>{b.experienceTitle}</h3>
             <ol className="entries">
               {b.experience.map(item => <Entry key={item.id} item={item} seeProject={b.seeProject} />)}
             </ol>
           </div>
           <div>
-            <h3 className="column-title">{b.educationTitle}</h3>
+            <h3 className="column-title" data-reveal>{b.educationTitle}</h3>
             <ol className="entries">
               {b.education.map(item => <Entry key={item.id} item={item} />)}
             </ol>

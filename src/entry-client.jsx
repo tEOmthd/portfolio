@@ -23,3 +23,6 @@ if (root.hasChildNodes()) {
   document.documentElement.lang = lang;
   createRoot(root).render(app);
 }
+
+// Animations chargées à part, après l'affichage : elles ne retardent pas la page
+import('./motion.js').then(m => m.initMotion());
