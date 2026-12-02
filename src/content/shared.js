@@ -50,8 +50,13 @@ export const IMAGES = {
   },
   // TODO : capture de DevArt, à fournir
   devart: null,
-  // TODO : photos du stage CryptoporticusVR, en attente de l'accord de la Ville d'Arles
-  cryptoStage: null,
+  // Photo de la Ville d'Arles, journée professionnelle du 2 juin 2026
+  cryptoStage: {
+    src: '/images/stage-cryptoportiques-800.webp',
+    srcSet: '/images/stage-cryptoportiques-400.webp 400w, /images/stage-cryptoportiques-800.webp 800w',
+    width: 800,
+    height: 500,
+  },
   photo: {
     src: '/images/teo-mathiaud-720.webp',
     srcSet: '/images/teo-mathiaud-400.webp 400w, /images/teo-mathiaud-720.webp 720w',

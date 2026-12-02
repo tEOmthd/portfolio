@@ -70,8 +70,7 @@ const fr = {
       maquetteTitle: "Maquette 3D des cryptoportiques d'Arles",
       romaineAlt: "Maquette 3D des cryptoportiques d'Arles, époque romaine : les galeries souterraines vues d'en haut.",
       medievaleAlt: "Maquette 3D des cryptoportiques d'Arles, époque médiévale : vue à l'intérieur d'une galerie voûtée.",
-      // TODO : texte alternatif des photos du stage, quand elles seront fournies
-      stageAlt: '',
+      stageAlt: "Présentation du stage le 2 juin 2026 à Arles, devant la diapositive « Scénariser la visite numérique des Cryptoportiques ».",
       details: [
         'La première version vient d\'un projet tutoré du BUT, fait en équipe. Pendant le stage, j\'étais le seul développeur et le Product Owner.',
         'Application Unity 6 en C# pour PC et Meta Quest 3 et 3S, avec XR Interaction Toolkit.',
@@ -165,8 +164,11 @@ const fr = {
   about: {
     title: 'À propos',
     photoAlt: 'Portrait de Téo Mathiaud, en chemise blanche, sur un fond clair.',
-    // TODO : 2 ou 3 phrases de présentation, à fournir
-    intro: [],
+    intro: [
+      "J'ai fait mon BUT Informatique à l'IUT d'Aix-Marseille, sur le site d'Arles. Je suis maintenant en Master ILSEN à Avignon Université.",
+      'Mes projets ont tous un utilisateur réel : une vidéaste qui met à jour son site seule, des équipes terrain qui saisissent leurs rapports sur tablette, le public qui a visité les cryptoportiques en VR aux Journées du patrimoine.',
+      'Sur chaque projet, je vais de la conception à la mise en ligne.',
+    ],
     stackTitle: 'Stack',
     stack: [
       { label: 'Web', value: 'React, TypeScript, JavaScript, HTML/CSS' },

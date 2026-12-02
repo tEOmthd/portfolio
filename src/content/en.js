@@ -70,8 +70,7 @@ const en = {
       maquetteTitle: '3D model of the Arles cryptoporticus',
       romaineAlt: '3D model of the Arles cryptoporticus, Roman period: the underground galleries seen from above.',
       medievaleAlt: '3D model of the Arles cryptoporticus, medieval period: view inside a vaulted gallery.',
-      // TODO: alt text for the internship photos, once they are provided
-      stageAlt: '',
+      stageAlt: 'Internship presentation on 2 June 2026 in Arles, in front of the slide about the digital tour of the cryptoporticus.',
       details: [
         'The first version came from a team project during my BUT. During the internship, I was the sole developer and the Product Owner.',
         'Unity 6 app in C# for PC and Meta Quest 3 and 3S, with XR Interaction Toolkit.',
@@ -165,8 +164,11 @@ const en = {
   about: {
     title: 'About',
     photoAlt: 'Portrait of Téo Mathiaud in a white shirt, against a light background.',
-    // TODO: 2 or 3 sentences about me, to be provided
-    intro: [],
+    intro: [
+      'I did my BUT in Computer Science at IUT Aix-Marseille, Arles campus. I am now in the ILSEN Master at Avignon Université.',
+      'Each of my projects has a real user: a videographer who updates her own site, field teams who fill in their reports on a tablet, visitors who toured the cryptoporticus in VR during European Heritage Days.',
+      'On every project, I go from design to launch.',
+    ],
     stackTitle: 'Stack',
     stack: [
       { label: 'Web', value: 'React, TypeScript, JavaScript, HTML/CSS' },
